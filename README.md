@@ -23,8 +23,8 @@ Verified on the current baseline:
 ## Download / installation
 
 **[Download the v4.19.325-ksunext1 release](https://github.com/bampudding/android_kernel_lenovo_tb371fc/releases/tag/v4.19.325-ksunext1)**.
-It contains the boot image, the matched vendor image, the ramoops DTB, the
-stock dtbo, the vbmeta template and `SHA256SUMS.txt`.
+It contains the boot image, the ramoops DTB, the stock dtbo, the vbmeta
+template and `SHA256SUMS.txt`.
 
 Before flashing:
 
